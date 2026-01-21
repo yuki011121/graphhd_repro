@@ -1,0 +1,21 @@
+{
+  "timestamp": "20260121_110530",
+  "datasets": {
+    "ENZYMES": {
+      "GIN": {
+        "accuracy_mean": 0.16666666666666669,
+        "accuracy_std": 2.7755575615628914e-17,
+        "train_time_mean": 4.859996891021728,
+        "inference_time_per_graph_mean": 8.208314577738443e-05
+      }
+    },
+    "PROTEINS": {
+      "GIN": {
+        "accuracy_mean": 0.6647683397683398,
+        "accuracy_std": 0.061140267837059475,
+        "train_time_mean": 9.769782304763794,
+        "inference_time_per_graph_mean": 8.595875791601233e-05
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "dataset": "MUTAG",
+  "n_splits": 10,
+  "timestamp": "20260120_230539",
+  "dataset_info": {
+    "name": "MUTAG",
+    "num_graphs": 188,
+    "num_classes": 2,
+    "avg_nodes": 17.930851063829788,
+    "std_nodes": 4.575664737098715,
+    "avg_edges": 19.79255319148936,
+    "std_edges": 5.684483160355228,
+    "class_distribution": {
+      "0": 63,
+      "1": 125
+    }
+  },
+  "methods": {
+    "GraphHD": {
+      "accuracy_mean": 0.8035087719298246,
+      "accuracy_std": 0.06637877718672613,
+      "train_time_mean": 0.23607978820800782,
+      "inference_time_mean": 0.0012073867502268294
+    },
+    "WL Kernel": {
+      "accuracy_mean": 0.8137426900584794,
+      "accuracy_std": 0.05538678581780112,
+      "train_time_mean": 0.03618245124816895,
+      "inference_time_mean": 0.0007009024508515296
+    },
+    "RF Baseline": {
+      "accuracy_mean": 0.8406432748538011,
+      "accuracy_std": 0.04785416242208884,
+      "train_time_mean": 0.048985075950622556,
+      "inference_time_mean": 0.00019532037757293523
+    }
+  }
+}

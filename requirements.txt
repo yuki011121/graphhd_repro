@@ -1,0 +1,14 @@
+# Core dependencies
+torch>=2.0.0
+torch-geometric>=2.0.0
+networkx>=3.0
+numpy<2  # GraKeL compatibility
+scikit-learn>=1.0.0
+grakel>=0.1.0
+
+# Visualization
+matplotlib>=3.5.0
+tqdm>=4.60.0
+
+# Hyperdimensional computing
+bhv>=1.4.0
